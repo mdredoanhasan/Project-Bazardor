@@ -83,13 +83,13 @@ const SignUpPage = () => {
   };
 
   return (
-    <div className="mx-auto w-full max-w-md py-10 text-center">
+    <div className="auth-page mx-auto w-full max-w-md py-10 text-center">
       <h1 className="text-2xl font-bold">অ্যাকাউন্ট তৈরি করুন</h1>
       <p className="mb-6 text-sm text-gray-600">
         বিনা খরচে সাইন আপ করে সব বিস্তারিত দাম দেখুন।
       </p>
 
-      <div className="rounded-3xl border bg-white p-6 text-left">
+      <div className="auth-card rounded-3xl border bg-white p-6 text-left">
         <Form
           className="flex flex-col gap-4"
           onSubmit={onSubmit}

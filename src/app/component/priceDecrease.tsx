@@ -6,7 +6,7 @@ export default async function PriceDecrease() {
 
   return (
     <div className="container mx-auto px-4">
-      <h1 className="mb-4 text-xl font-bold sm:text-2xl">
+      <h1 className="product-section-heading mb-4 text-xl font-bold sm:text-2xl">
         <span className="text-green-600">▼</span> আজ দাম কমেছে
       </h1>
 
@@ -15,7 +15,7 @@ export default async function PriceDecrease() {
           <Link
             key={p.id}
             href={`/product/${p.slug}`}
-            className="block rounded-3xl border bg-white p-4"
+            className="product-card block rounded-3xl border bg-white p-4"
           >
             <div className="flex items-center gap-3">
               <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-gray-100 text-3xl">

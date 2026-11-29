@@ -40,9 +40,9 @@ const HeaderPage = () => {
   };
 
   return (
-    <div className="border border-b-black/10">
-      <div className="container mx-auto my-3 flex items-center justify-between gap-3 px-4">
-        <Link href="/" className="min-w-0">
+    <header className="site-header border-b">
+      <div className="site-header__inner container mx-auto flex items-center justify-between gap-3 px-4">
+        <Link href="/" className="site-brand min-w-0">
           <div className="flex items-center">
             <Image
               src="/Stack.png"
@@ -130,19 +130,19 @@ const HeaderPage = () => {
         ) : (
           <div className="flex shrink-0 items-center gap-1 sm:gap-2">
             <Link href={"/sign-in"}>
-              <Button className="bg-white px-2 text-sm text-black sm:px-4">
+              <Button className="site-sign-in px-2 text-sm sm:px-4">
                 সাইন ইন
               </Button>
             </Link>
             <Link href={"/sign-up"}>
-              <Button className="bg-[#05893e] px-2 text-sm sm:px-4">
+              <Button className="hero-cta px-2 text-sm sm:px-4">
                 সাইন আপ
               </Button>
             </Link>
           </div>
         )}
       </div>
-    </div>
+    </header>
   );
 };
 

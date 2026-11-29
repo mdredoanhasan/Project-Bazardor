@@ -101,7 +101,7 @@ export default function ProfilePage() {
       </div>
 
       {/* User card */}
-      <section className="flex items-center justify-between gap-4 rounded-3xl border bg-white p-5">
+      <section className="market-surface flex items-center justify-between gap-4 rounded-3xl border p-5">
         <div className="flex items-center gap-4">
           {image ? (
             <Image
@@ -131,7 +131,7 @@ export default function ProfilePage() {
       </section>
 
       {/* Info card */}
-      <section className="rounded-3xl border bg-white p-5">
+      <section className="market-surface rounded-3xl border p-5">
         <h2 className="mb-4 font-semibold">তথ্য</h2>
 
         <form className="space-y-3 px-3 pb-3" onSubmit={handleUpdateName}>

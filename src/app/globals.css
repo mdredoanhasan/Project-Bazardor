@@ -1,3 +1,337 @@
 @import "tailwindcss";
-@import "@heroui/styles"; 
+@import "@heroui/styles";
 
+:root {
+  color-scheme: light;
+  --page-bg: #f5f7f0;
+  --surface: #ffffff;
+  --surface-soft: #edf5e9;
+  --ink: #203126;
+  --muted: #68766b;
+  --brand: #16733b;
+  --brand-deep: #105b30;
+  --brand-tint: #e6f2e7;
+  --accent: #e6a32a;
+  --line: #dce6db;
+  --danger: #bd4d42;
+  --shadow-card: 0 12px 32px rgb(26 63 38 / 7%);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100%;
+  background: var(--page-bg);
+  color: var(--ink);
+  font-family: var(--font-hind-siliguri), system-ui, sans-serif;
+}
+
+::selection {
+  background: #cfe7d0;
+  color: var(--brand-deep);
+}
+
+a,
+button,
+input,
+select {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid rgb(22 115 59 / 38%);
+  outline-offset: 3px;
+}
+
+.site-header {
+  position: relative;
+  z-index: 10;
+  border-color: var(--line);
+  background: rgb(255 255 255 / 94%);
+  box-shadow: 0 3px 16px rgb(30 55 36 / 4%);
+  backdrop-filter: blur(12px);
+}
+
+.site-header__inner {
+  min-height: 68px;
+}
+
+.site-brand {
+  color: var(--brand-deep);
+  transition: color 180ms ease;
+}
+
+.site-brand:hover {
+  color: var(--brand);
+}
+
+.site-sign-in {
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--brand-deep);
+  transition:
+    background-color 180ms ease,
+    border-color 180ms ease;
+}
+
+.site-sign-in:hover {
+  border-color: #b7d2b8;
+  background: var(--brand-tint);
+}
+
+.site-nav {
+  border-color: var(--line);
+  background: #fbfcf9;
+}
+
+.category-nav a {
+  border: 1px solid transparent;
+  border-radius: 999px;
+  color: var(--muted);
+  transition:
+    background-color 180ms ease,
+    border-color 180ms ease,
+    color 180ms ease,
+    transform 180ms ease;
+}
+
+.category-nav a:hover {
+  border-color: #cfe1cf;
+  background: var(--brand-tint);
+  color: var(--brand-deep);
+  transform: translateY(-1px);
+}
+
+.category-nav a[aria-current="page"] {
+  border-color: var(--brand);
+  background: var(--brand);
+  color: #fff;
+  box-shadow: 0 4px 10px rgb(22 115 59 / 18%);
+}
+
+.market-ticker {
+  overflow: hidden;
+  border-color: var(--line);
+  background: #eaf3e8;
+  color: #314d38;
+}
+
+.market-ticker__item {
+  padding-block: 0.1rem;
+}
+
+.site-main {
+  position: relative;
+  isolation: isolate;
+  background:
+    radial-gradient(ellipse at 2% 2%, rgb(230 242 231 / 70%), transparent 30rem),
+    var(--page-bg);
+  animation: page-enter 500ms ease both;
+}
+
+.hero-banner {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border: 1px solid #dce8d8;
+  background: linear-gradient(118deg, #eaf5e9 0%, #f5f7ef 58%, #fbf0df 100%);
+  box-shadow: var(--shadow-card);
+  animation: rise-in 650ms cubic-bezier(0.2, 0.75, 0.25, 1) both;
+}
+
+.hero-banner::before,
+.hero-banner::after {
+  position: absolute;
+  z-index: -1;
+  border-radius: 999px;
+  content: "";
+  pointer-events: none;
+}
+
+.hero-banner::before {
+  top: -8rem;
+  right: 12%;
+  width: 18rem;
+  height: 18rem;
+  background: rgb(255 255 255 / 38%);
+}
+
+.hero-banner::after {
+  right: -3rem;
+  bottom: -7rem;
+  width: 17rem;
+  height: 17rem;
+  background: rgb(230 163 42 / 12%);
+}
+
+.hero-date {
+  display: inline-flex;
+  border: 1px solid #c8dec8;
+  background: rgb(255 255 255 / 68%);
+  color: var(--brand-deep);
+}
+
+.hero-cta {
+  border: 1px solid var(--brand);
+  background: var(--brand);
+  color: #fff;
+  box-shadow: 0 7px 16px rgb(22 115 59 / 20%);
+  transition:
+    background-color 180ms ease,
+    box-shadow 180ms ease,
+    transform 180ms ease;
+}
+
+.hero-cta:hover {
+  background: var(--brand-deep);
+  box-shadow: 0 10px 22px rgb(22 115 59 / 25%);
+  transform: translateY(-2px);
+}
+
+.hero-illustration {
+  filter: drop-shadow(0 12px 12px rgb(75 83 44 / 12%));
+  animation: produce-float 5s ease-in-out infinite;
+}
+
+.product-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  color: var(--ink);
+}
+
+.product-section-heading::before {
+  width: 0.28rem;
+  height: 1.3em;
+  border-radius: 1rem;
+  background: var(--accent);
+  content: "";
+}
+
+.product-card,
+.market-surface,
+.auth-card {
+  border-color: var(--line);
+  background: var(--surface);
+  box-shadow: 0 4px 14px rgb(26 63 38 / 3%);
+}
+
+.product-card {
+  position: relative;
+  overflow: hidden;
+  transition:
+    border-color 200ms ease,
+    box-shadow 200ms ease,
+    transform 200ms ease;
+  animation: rise-in 500ms ease both;
+}
+
+.product-card::after {
+  position: absolute;
+  inset: auto 1rem 0;
+  height: 2px;
+  border-radius: 2px 2px 0 0;
+  background: var(--accent);
+  content: "";
+  opacity: 0;
+  transform: scaleX(0.45);
+  transition:
+    opacity 200ms ease,
+    transform 200ms ease;
+}
+
+.product-card:hover {
+  border-color: #b7d2b8;
+  box-shadow: var(--shadow-card);
+  transform: translateY(-4px);
+}
+
+.product-card:hover::after {
+  opacity: 1;
+  transform: scaleX(1);
+}
+
+.product-card:nth-child(3n + 2) {
+  animation-delay: 60ms;
+}
+
+.product-card:nth-child(3n) {
+  animation-delay: 120ms;
+}
+
+.auth-card {
+  box-shadow: 0 16px 42px rgb(26 63 38 / 8%);
+  animation: rise-in 550ms ease both;
+}
+
+.auth-page {
+  padding-inline: 1rem;
+}
+
+.site-footer {
+  border-color: var(--line);
+  background: #fff;
+}
+
+.site-footer__inner {
+  color: var(--muted);
+}
+
+.site-main :is(input, select) {
+  border-color: var(--line);
+  color: var(--ink);
+}
+
+.site-main :is(input, select):focus {
+  border-color: var(--brand);
+  box-shadow: 0 0 0 3px rgb(22 115 59 / 12%);
+}
+
+@keyframes page-enter {
+  from {
+    opacity: 0.75;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes produce-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

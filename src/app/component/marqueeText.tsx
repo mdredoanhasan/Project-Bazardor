@@ -19,13 +19,13 @@ const Marquee = async () => {
   const data = await getProducts();
 
   return (
-    <div className="border-b">
+    <div className="market-ticker border-b">
       <MarqueeText className="m-2">
         {data.map((p) => {
           const t = trend[p.change.dir];
 
           return (
-            <span key={p.id} className="mx-6 my-2 inline-flex items-center gap-2">
+            <span key={p.id} className="market-ticker__item mx-6 my-2 inline-flex items-center gap-2">
               <span>{p.image}</span>
               <span>{p.nameBn}</span>
               <span>{`${p.today} টাকা/${unitBn[p.unit] ?? p.unit}`}</span>

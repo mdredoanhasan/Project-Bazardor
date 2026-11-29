@@ -7,7 +7,7 @@ const Navbar = async () => {
   const data: ProductCategory[] = await res.json();
 
   return (
-    <nav className="border-b border-b-black/10">
+    <nav className="site-nav border-b">
       <div className="container mx-auto my-3">
         <CategoryNavLinks categories={data} />
       </div>

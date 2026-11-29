@@ -19,7 +19,7 @@ export default async function AllProducts() {
   const data = await getProducts();
   return (
     <div id="products" className="container mx-auto mt-10 mb-14 px-4 sm:mt-14">
-      <h1 className="text-2xl font-bold">সব পণ্য</h1>
+      <h1 className="product-section-heading text-2xl font-bold">সব পণ্য</h1>
       <p className="mb-4 text-sm text-gray-600">
         মোট {data.length}টি পণ্য দেখানো হচ্ছে
       </p>
@@ -32,7 +32,7 @@ export default async function AllProducts() {
             <Link
               key={p.id}
               href={`/product/${p.slug}`}
-              className="block rounded-3xl border bg-white p-4"
+              className="product-card block rounded-3xl border bg-white p-4"
             >
               <div className="flex items-center gap-3">
                 <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-gray-100 text-3xl">

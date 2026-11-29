@@ -64,7 +64,7 @@ export default async function ProductDetailPage({
       </nav>
 
       {/* Header card */}
-      <div className="flex flex-col gap-4 rounded-3xl border bg-white p-6 sm:flex-row sm:items-center sm:justify-between">
+      <div className="market-surface flex flex-col gap-4 rounded-3xl border p-6 sm:flex-row sm:items-center sm:justify-between">
         <div className="flex items-center gap-4">
           <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-gray-100 text-4xl">
             {product.image}
@@ -93,7 +93,7 @@ export default async function ProductDetailPage({
       </div>
 
       {/* Summary + table */}
-      <div className="rounded-3xl border bg-white p-4 sm:p-6">
+      <div className="market-surface rounded-3xl border p-4 sm:p-6">
         <h2 className="mb-4 font-bold">দামের সারসংক্ষেপ</h2>
 
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">

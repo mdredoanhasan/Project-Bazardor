@@ -18,7 +18,7 @@ export default function CategoryNavLinks({
   const pathname = usePathname();
 
   return (
-    <div className="flex gap-2 overflow-x-auto px-4 pb-1 sm:flex-wrap sm:overflow-visible sm:px-0 sm:pb-0">
+    <div className="category-nav flex gap-2 overflow-x-auto px-4 pb-1 sm:flex-wrap sm:overflow-visible sm:px-0 sm:pb-0">
       {categories.map((category) => {
         const href = `/category/${category.slug}`;
         const isActive = pathname === href;
@@ -31,7 +31,7 @@ export default function CategoryNavLinks({
             className={`shrink-0 rounded-lg px-3 py-1.5 transition-colors ${
               isActive
                 ? "bg-[#05893e] text-white"
-                : "text-gray-800 hover:bg-[#05893e] hover:text-white"
+                  : "text-gray-800 hover:bg-[#05893e] hover:text-white"
             }`}
           >
             {category.icon} {category.nameBn}

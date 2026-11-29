@@ -59,7 +59,7 @@ export default function CategoryProductList({
 
   return (
     <>
-      <div className="flex items-center justify-end gap-2 rounded-2xl border bg-white p-3 text-sm sm:p-4">
+      <div className="market-surface flex items-center justify-end gap-2 rounded-2xl border p-3 text-sm sm:p-4">
         <label htmlFor="product-price-sort" className="shrink-0 text-gray-600">
           সাজান
         </label>
@@ -108,7 +108,7 @@ export default function CategoryProductList({
             <Link
               key={product.id}
               href={`/product/${product.slug}`}
-              className="block rounded-2xl border bg-white p-4"
+              className="product-card block rounded-2xl border bg-white p-4"
             >
               <div className="flex items-center gap-3">
                 <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-gray-100 text-2xl">

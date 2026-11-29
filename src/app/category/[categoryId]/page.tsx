@@ -22,7 +22,7 @@ const CategoryPage = async ({
   return (
     <div className="container mx-auto mt-8 mb-20 space-y-4 px-4 sm:mt-14 sm:mb-32">
       {/* Category header */}
-      <div className="flex items-center gap-3 rounded-2xl border bg-white p-4">
+      <div className="market-surface flex items-center gap-3 rounded-2xl border p-4">
         <span className="text-4xl">{data[0].categoryIcon}</span>
         <div>
           <h1 className="text-xl font-bold">{data[0].categoryNameBn}</h1>
